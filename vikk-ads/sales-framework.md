@@ -121,14 +121,16 @@ Listen for: shared leads, missed calls, wrong practice area, price volatility, n
 
 Only start this chapter once they've talked. The story is the same every time, but the emphasis comes from what they said in Chapter 2. If they complained about junk calls, lean on the case summary. If they complained about cost swings, lean on no auction. If they complained about missed calls, lean on the consumer choosing them inside the app.
 
-**The shape of it** (full text in `vikk-story.md`):
+**The shape of it** (full text in `vikk-story.md`). It's a story about one person, Maria, told in present tense:
 
-1. **Start with the person.** Most people with a legal problem never call a lawyer. They go to Google, now ChatGPT, and ChatGPT gets legal questions wrong more than half the time. Vikk was built to fix that: an AI legal assistant trained on the law, state by state. Half a million people have used it. "I had nobody to help me until now."
-2. **The turn.** Once a person understands their situation, a lot of them realize they need a real attorney. At that moment they aren't shopping. They're inside a conversation where they've already said what happened, where, and how bad. Vikk shows attorneys in their state who handle that. They read profiles. They choose.
-3. **What lands on the desk.** Not a phone number. A case summary in the consumer's words with the facts pulled out: car accident, Illinois, broken arm, medical treatment, no police report. Show the connect form here. That screen does the selling.
-4. **The economics, briefly.** Pay only when someone picks you. No auction. No missed-call penalty. Details wait for Chapter 5.
-5. **The proof.** Joseph Samo, Vista CA, PI. Thirteen injured Californians chose him in thirty days. "These weren't people I had to convince."
-6. **The close of the story.** "We help the person figure out what's going on. Then we help them find you."
+1. **11:47 PM, two days after the crash.** Neck hurts, can't sleep, insurer keeps calling for a recorded statement. No lawyer. Afraid of being told no. So she picks up her phone and asks.
+2. **The wrong answer she almost got.** ChatGPT, confidently wrong more than half the time. Stanford tested it.
+3. **Somebody on her side.** Vikk asks what state, asks if she's seen a doctor, tells her in plain English not to give that statement yet, and why. First time in two days someone is on her side.
+4. **Then you.** Vikk shows her a few injury attorneys near her. She reads Joseph Samo's profile. She taps Connect. What lands for Joseph isn't a phone number four other firms bought. It's Maria, in her own words. She picked him. She's waiting for him.
+5. **The proof.** Thirteen Marias picked Joseph in his first month. "These weren't people I had to convince."
+6. **The close.** "Half a million Marias have come to Vikk because they had nobody else to ask. We help them understand what's happening. Then, when they need you, we put you in the room. You only pay when she picks you."
+
+Swap Maria for their practice area: the person two nights after being served, the kid googling from the back of a squad car at 1 AM. Same beats.
 
 **Working notes:**
 

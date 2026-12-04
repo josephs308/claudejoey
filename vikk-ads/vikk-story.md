@@ -14,31 +14,41 @@ Everything here is sourced from the docs in `source/`. Things I still need from 
 
 ## The 90-second version (Chapter 4)
 
-**Start with the person, not the product.**
-
-"Let me tell you where this came from.
-
-Most people with a legal problem never call a lawyer. They don't know if they have a case, they don't know what it costs, and they're scared of being told no. So they go to Google, and now they go to ChatGPT. And ChatGPT gets legal questions wrong more than half the time. Stanford measured it.
-
-Vikk was built to fix that. It's an AI legal assistant that's trained on the law, state by state. Someone types 'I got rear-ended two nights ago, my neck hurts, the insurer keeps calling, do I need a lawyer?' and Vikk actually walks them through it. Their rights in their state. What to do next. What to document. It'll draft the demand letter if that's all they need.
-
-Half a million people have used it. The reviews say the same thing over and over: 'I had nobody to help me until now.'
-
-**Then the turn to the lawyer.**
-
-Here's what that creates for you. A lot of those people, once they understand their situation, realize they need a real attorney. And at that moment they're not shopping. They're not opening five tabs and calling six firms. They're sitting inside a conversation where they've already told Vikk what happened, where, when, how badly they're hurt.
-
-That's where you come in. Vikk shows them a few attorneys in their state who handle that kind of case. They read your profile. They choose you. And what lands on your desk isn't a phone number. It's a case summary, in their words, with the facts already pulled out: car accident, Illinois, broken arm, medical treatment, no police report yet.
-
-You only pay when someone picks you. No auction. No bidding war with the billboard firms. And no penalty from Google when you miss a call at eleven at night.
-
-**Then the proof.**
-
-A PI attorney in Vista, California, Joseph Samo, claimed his profile, set a budget, and in his first thirty days thirteen injured Californians chose him. His words: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.'
-
-That's the whole idea. We help the person figure out what's going on. Then we help them find you."
+Told, not read. One person at the center. Her name is Maria and she's real; she's the consumer in Vikk's own customer story, details changed for privacy.
 
 ---
+
+"Let me tell you about Maria.
+
+It's 11:47 at night. Two days ago somebody rear-ended her. Her neck still hurts. She hasn't slept right since. And her phone keeps lighting up with the other driver's insurance company, friendly voice, asking her to just give a quick recorded statement so they can 'get this resolved.'
+
+She doesn't have a lawyer. She's never had a lawyer. She doesn't know if she even has a case, and the idea of calling a law office and getting told 'sorry, not worth our time' feels worse than the neck.
+
+So she does what everybody does now. She picks up her phone and she asks.
+
+A year ago she'd have asked ChatGPT, and ChatGPT would have confidently told her something wrong. Stanford tested it. More than half the time, wrong. On her neck. On her kids' mom.
+
+Instead she asks Vikk. And Vikk doesn't lecture her. It asks her what state she's in. It asks if she's been seen by a doctor. It tells her, in plain English, don't give that statement yet. Here's why. Here's what to write down tonight. Here's what your rights are in California.
+
+For the first time in two days, somebody is on her side.
+
+And then Vikk says: you may want to talk to an injury attorney. Here are a few near you. She reads two profiles. One of them is a guy in Vista named Joseph Samo. She reads about him for maybe a minute. She taps Connect.
+
+What shows up for Joseph isn't a phone number from a lead vendor that four other firms also bought. It's Maria. In her own words. Rear-ended, two days ago, neck, insurer calling, no statement given yet, California. She picked him. She's waiting for him.
+
+Thirteen people like Maria picked Joseph in his first month. And here's what he said about it: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.'
+
+That's what we built. Half a million Marias have come to Vikk at the worst moment of their week because they had nobody else to ask. One of the reviews just says: 'I had nobody to help me until now.'
+
+We help the Marias understand what's happening to them. And then, when they need you, we put you in the room.
+
+You only pay when she picks you."
+
+---
+
+**Why this version works:** the attorney has met a hundred Marias. They've also lost a hundred Marias to the insurer's recorded statement and to the firm that answered first. By the time you get to Joseph's quote, they're not evaluating a product. They're thinking about the one that got away last month.
+
+**Where to bend it:** If they're family law, Maria becomes the person two nights after being served. Criminal defense, the kid who got pulled over at 1 AM and is googling in the back of the car. Same beats: scared, alone, asking at midnight, finally someone on their side, then you.
 
 ## The long version (when they lean in)
 
@@ -90,6 +100,10 @@ Help people understand their legal situation, and when they need a lawyer, conne
 
 ## Lines to keep
 
+- "For the first time in two days, somebody is on her side."
+- "She picked him. She's waiting for him."
+- "We put you in the room."
+- "You only pay when she picks you."
 - "We help the person figure out what's going on. Then we help them find you."
 - "They're not shopping. They're asking."
 - "What lands on your desk isn't a phone number. It's a case."
