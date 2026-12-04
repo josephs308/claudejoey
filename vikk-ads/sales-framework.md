@@ -117,14 +117,24 @@ Listen for: shared leads, missed calls, wrong practice area, price volatility, n
 
 ## Chapter 4 – Our story
 
-*Goal: show where Vikk sits in the consumer's journey.*
+*Goal: show where Vikk sits in the consumer's journey, and why that creates something new for them.*
 
-- Consumer asks Vikk a legal question, at 11:47 PM, before they've searched for a lawyer.
-- Vikk gathers the facts in conversation. Sponsored rail shows attorneys in their state.
-- Consumer taps Connect, reviews profiles, sends a case summary with keywords and intake fields.
-- Show the connect form. That screen does the selling.
+Only start this chapter once they've talked. The story is the same every time, but the emphasis comes from what they said in Chapter 2. If they complained about junk calls, lean on the case summary. If they complained about cost swings, lean on no auction. If they complained about missed calls, lean on the consumer choosing them inside the app.
 
-**Working notes:** _(to fill in together)_
+**The shape of it** (full text in `vikk-story.md`):
+
+1. **Start with the person.** Most people with a legal problem never call a lawyer. They go to Google, now ChatGPT, and ChatGPT gets legal questions wrong more than half the time. Vikk was built to fix that: an AI legal assistant trained on the law, state by state. Half a million people have used it. "I had nobody to help me until now."
+2. **The turn.** Once a person understands their situation, a lot of them realize they need a real attorney. At that moment they aren't shopping. They're inside a conversation where they've already said what happened, where, and how bad. Vikk shows attorneys in their state who handle that. They read profiles. They choose.
+3. **What lands on the desk.** Not a phone number. A case summary in the consumer's words with the facts pulled out: car accident, Illinois, broken arm, medical treatment, no police report. Show the connect form here. That screen does the selling.
+4. **The economics, briefly.** Pay only when someone picks you. No auction. No missed-call penalty. Details wait for Chapter 5.
+5. **The proof.** Joseph Samo, Vista CA, PI. Thirteen injured Californians chose him in thirty days. "These weren't people I had to convince."
+6. **The close of the story.** "We help the person figure out what's going on. Then we help them find you."
+
+**Working notes:**
+
+- 90 seconds, then stop and ask: "Does that match what you're seeing with the people who call you?" Get them talking again before Chapter 5.
+- Say the legal line once, plainly: Vikk is a technology company, not a law firm or referral service. The consumer chooses.
+- Lines to avoid are listed in `vikk-story.md`: exclusive, vetted, cheaper than LSA, referral.
 
 ## Chapter 5 – Fit
 
