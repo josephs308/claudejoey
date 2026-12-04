@@ -11,7 +11,7 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 ## The company
 
 - **Vikk** (vikk.ai) is an AI-native legal tech startup. Consumer side: an AI legal-assistance app. Nick says 500,000+ consumers use Vikk to get help with legal issues.
-- **Vikk Ads** is the B2B product: three placements that put attorneys in front of those consumers. **Banner Ads** (monthly, 3 slots per area, card shown beside the chat), **Connect Ads** (pay per connect when a consumer taps "Connect with Legal Pro" and picks the attorney; priced by state × practice area, PI default $230/connect), and the **Legal Directory** (free claim = Verified badge, paid Featured placement). Plan packages run $5,000 / $7,500 / $10,000 in credits. Full detail in `product-and-pricing.md`.
+- **Vikk Ads** is the B2B product: three placements that put attorneys in front of those consumers. **Banner Ads** (monthly, 3 slots per area, card shown beside the chat), **Connect Ads** (pay per connect when a consumer taps "Connect with Legal Pro" and picks the attorney; priced by state × practice area, PI default $165/connect and $230 in California), and the **Legal Directory** (free claim = Verified badge, paid Featured placement). Plan packages run $5,000 / $7,500 / $10,000 in credits. Full detail in `product-and-pricing.md`.
 - Current top-of-funnel play is a **"claim your profile" campaign** on the directory. Cold email was tried and, in Nick's words, "was awful."
 - Each connect arrives with an AI-written case summary, auto-detected keywords, and optional structured intake fields (injury type, at fault, treated by a doctor, etc.). This is the asset the lead-specificity idea builds on.
 - CRM is **Zoho CRM**. Closed accounts get handed to Customer Success.
@@ -27,8 +27,8 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 
 ## The deal
 
-- Upwork offer received Dec 3, 2026: **Hourly, $25/hr**, contract title "Founding Account Executive – Vikk Ads". Respond by **Dec 10**.
-- Nick's message alongside the offer: hourly during the trial period ("I value your time") **plus 30% commission** on closed deals.
+- Upwork offer received Dec 3, 2026: **Hourly, $25/hr**, contract title "Founding Account Executive – Vikk Ads". Respond by **Dec 10**. Not accepted yet as of Dec 4.
+- Nick's message alongside the offer: hourly during the trial period ("I value your time") **plus 30% commission** on closed deals. The commission is not in the Upwork contract terms. It is only in the chat message.
 - Backstory on comp: Nick first proposed commission-only to start because another rep ("EJ") started that way and he wanted to be "fair politically." Salary side would kick in once there was any sign of progression (lawyer replies, not necessarily closed-won). Joey pushed back; Nick came back with the hourly + 30% offer.
 - Another rep, EJ, is already on the team on commission only. Nick is not sure EJ is "the one." EJ "has gusto but needs to get lawyer replies."
 
@@ -52,7 +52,7 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 
 - Current sales scripts and sales data (promised Oct 27). Collateral received Dec 4 (see `source/`), but no scripts or close-rate data yet.
 - Demo and training session (promised Oct 27).
-- Answers to the pricing gaps in `product-and-pricing.md`: Banner Ad price, Featured directory price, credits-to-dollars, whether the matrix is current ($230 vs $320 for CA PI), minimum commitment, exclusivity on connects.
+- Answers to the pricing gaps in `product-and-pricing.md`: Banner Ad price, Featured directory price, credits-to-dollars, whether issue-level targeting is live, minimum commitment, exclusivity on connects.
 - Confirmation of exactly what the 30% commission is calculated on (first month? lifetime? gross or net?). Not spelled out anywhere in writing yet.
 - Zoho CRM access.
 - Clarity on how leads are routed between Joey and EJ.

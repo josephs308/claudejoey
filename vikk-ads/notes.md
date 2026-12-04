@@ -4,16 +4,34 @@ Newest at the top. Date each entry.
 
 ---
 
+## 2026-12-04 – Second pass: corrections
+
+Re-checked every source. Fixes, most important first:
+
+- **I misread the price matrix.** The PDF's columns are alphabetical, so Medical Malpractice comes right before Personal Injury, and I had them swapped. Several other columns were shifted too. **PI default is $165, not $230. California PI is $230, not $320.** Med mal is the $230 default / $320 California column. All tables in `product-and-pricing.md` are rebuilt from the PDF.
+- **There is no $230 vs $320 discrepancy.** The Samo case study ($230 per CA PI connect) matches the matrix exactly. Do not raise it with Nick.
+- **The LSA comparison was apples to oranges.** I compared Vikk's cost per signed case to LSA's cost per lead. Per lead, Vikk is pricier than the "$150+" LSA floor its own deck quotes. The pitch has to be quality and ops load, not price. The 30% sign rate was my assumption, not a sourced number.
+- **"Qualified" means less than the decks imply.** The case study defines a qualified connect as real person, PI matter, real contact info. The "merit assessment" line in the Lead Acquisition Matrix goes further than that. Don't promise merit screening.
+- **Issue-level targeting may already exist.** The Media Kit says profiles show "based on practice area, location, and the specific legal issue being discussed." Ask Nick before pitching Premium Connect as new.
+- **Exclusivity contradiction.** The case study says the consumer "picked him." The product shows a "Message 3 attorneys" screen.
+- **Bar-rule risk on Premium Connect.** Paying per lead is generally allowed when the vendor does not recommend a lawyer and payment is not tied to the fee. Charging more for "better cases," or Vikk judging merit, edges toward a referral service, which the fine print says Vikk is not. Frame it as attorney-chosen filters, never tie price to case value or outcome, and ask Nick whether Cooley has reviewed pricing.
+- **The 30% commission is not in the Upwork contract.** The offer itself is $25/hr only. The 30% lives in a chat message. Also, the offer is not accepted yet and expires Dec 10.
+- **Collateral typos and copy-paste errors** listed at the bottom of `product-and-pricing.md`. Small, easy win to hand Nick in week one.
+- Audio transcription of the walkthrough video was blocked in this environment. Notes on the video still come from the screens only.
+
+---
+
 ## 2026-12-04 – Went through the sales collateral (15 files from Nick's deck folder)
+
+*Some figures in this entry were wrong. See the corrections entry above.*
 
 Everything is summarized in `product-and-pricing.md`. What changed in my thinking:
 
-- **Vikk already prices leads by specificity, on two axes.** The Connect Ads matrix sets a price per connect by **state × practice area** (PI default $230, CA $320, DC $340; wills & estates $45; pro bono $25 flat). So "more specific = higher cost" is not a new idea to them. It is how they already price. My pitch to Nick needs to be about the **third axis**: case facts *within* a practice area.
+- **Vikk already prices leads by specificity, on two axes.** The Connect Ads matrix sets a price per connect by **state × practice area** (PI default $165, CA $230, DC $245; med mal default $230, CA $320; wills & estates $45; pro bono $25). So "more specific = higher cost" is not a new idea to them. It is how they already price. My pitch to Nick needs to be about the **third axis**: case facts *within* a practice area.
 - **The data for that third axis already exists in the product.** The walkthrough video shows the connect form generating an editable "My Legal Matter" summary, **auto-detected keywords** (Car Accident, Illinois, Broken Arm, Medical Assistance, Police Report, Insurance...), and **structured intake fields per case type** (injury type, doctor treatment, at fault, incident date, accident type, already has an attorney). Nobody is pricing on those fields yet, as far as the collateral shows. That is the opening.
 - **Reframe the tiers.** Old draft was Visibility / Qualified / Case-matched. Better to map to what exists: Banner Ad = visibility, standard Connect = practice area + state (today's matrix), **Premium Connect** = standard price plus an uplift when the case clears attorney-set thresholds (e.g. PI: injury confirmed + medical treatment + not at fault + no attorney yet). Attorney sets the filters; Vikk charges more for a connect that matches them and routes non-matching connects at the standard rate or not at all.
-- **Pricing discrepancy to raise.** Customer story has Joseph Samo (Vista, CA) at $230/connect. The matrix says CA PI is $320. Need to know which is live before I quote anyone in California.
-- **Cost-per-case math now has real inputs.** Samo: 13 connects, $2,990 in month one. At a 30% sign rate that's ~4 PI cases for $2,990, about $750 per signed case. An LSA PI lead in SoCal runs $150+ before the firm's own intake does the screening. That comparison is the pitch.
-- **"Exclusive" is a trap question.** The consumer can select up to 5 attorneys on the connect form. The Vikk line is "the consumer chooses you," which is true and better than a blind shared lead, but it is not exclusive. Need Nick's approved answer.
+- **Cost-per-case math now has real inputs.** Samo: 13 connects, $2,990 in month one. If, say, 30% sign, that's ~4 PI cases for $2,990, about $750 per signed case. Compare cost per case to cost per case, using the firm's own LSA sign rate, not Vikk's price per lead to LSA's.
+- **"Exclusive" is a trap question.** Consumers see up to five attorneys, and the demo shows one case sent to three firms at once. The Vikk line is "the consumer chooses you," which is true and better than a blind shared lead, but it is not exclusive. Need Nick's approved answer.
 - **Scale numbers don't agree across docs.** Ads collateral says 500K+ users. Consumer Reviews doc says 120,000+ active users, 3,000+ reviews. Use 500K+ (Nick's number) but know the gap.
 - **Agency channel is real.** Up to 20% rev share for agencies. Agencies I know from the LSA world are a warm list worth building in week two.
 
