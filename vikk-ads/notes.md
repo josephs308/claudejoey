@@ -4,6 +4,18 @@ Newest at the top. Date each entry.
 
 ---
 
+## 2026-12-04 – Day 1 prep
+
+Drafted `day-1-with-nick.md`: what to ask for, what to present, and a 30-day plan. New ideas added alongside lead specificity:
+
+- **Speed-to-lead SLA.** 5-minute human response on inbound during business hours, tracked in Zoho. Cheapest lever on close rate and an early "progression" signal for Nick.
+- **Claim-your-profile funnel.** Add practice-area / will-not-take / market questions to the claim flow. Trigger a sales touch on claim, not a drip.
+- **Cost-per-case calculator.** One-pager for calls: lead price, contact rate, sign rate, average case value. Reuse the LSA cost-per-lead framing attorneys already know.
+- **Feedback loop.** Objection and feature-request log plus a weekly 15-minute sync with Nick.
+- **Commission definition.** Get the 30% defined in writing on day 1 (what base, what period, when paid, churn handling).
+
+---
+
 ## 2026-12-03 – Make our leads extremely specific
 
 **The idea:** price and pitch leads by how specific they are. The more specific the case type, the higher the cost to the attorney.

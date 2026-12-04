@@ -4,6 +4,7 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 
 - `README.md` – who/what/where: the brief on the company, the role, the deal, and the timeline.
 - `notes.md` – running notes and ideas. Add to the top as they come.
+- `day-1-with-nick.md` – agenda for the first day: asks, proposals, 30-day plan.
 
 ## The company
 
