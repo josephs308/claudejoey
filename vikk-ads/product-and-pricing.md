@@ -180,7 +180,7 @@ Best-fit firms per the deck: PI firms needing better intakes, high-CPC markets, 
 
 ## Social proof I can use
 
-- Joseph Samo (Samo Law Group, PI, Vista CA): 13 connects in 30 days at $230.
+- Joseph Samo (Samo Law Group, PI, Vista CA): 13 connects in 30 days at $230. **He is also a seed investor.** Say so when I use the story.
 - Holly R. Davis (Kirker Davis LLP, Austin TX), 4.7/5, also an advisor.
 - Logo wall ("Firms Who Trust Vikk"): Levinson & Stefani, McCready Law, Sky Law Firm, Parker Law Firm, Dell Disability Lawyers, Malman Law, Petrov PI, Betts Law Group, Kirker Davis, Samo Law Group, Monge & Associates, Steele Law (criminal), Right Lawyers (divorce), Law Office of John Guidry (criminal defense), Flesch Law (Denver injury), Sara Poster (West Hollywood accident/injury), and ~40 more. Heavy on PI, but criminal, family, disability, tax and labor are represented.
 - Consumer reviews: 4.8 avg, "way more accurate than ChatGPT" is a recurring theme.

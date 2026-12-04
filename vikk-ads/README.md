@@ -17,7 +17,8 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 - Current top-of-funnel play is a **"claim your profile" campaign** on the directory. Cold email was tried and, in Nick's words, "was awful."
 - Each connect arrives with an AI-written case summary, auto-detected keywords, and optional structured intake fields (injury type, at fault, treated by a doctor, etc.). This is the asset the lead-specificity idea builds on.
 - CRM is **Zoho CRM**. Closed accounts get handed to Customer Success.
-- Point of contact: **Nick Romaya** (Nicholas / Walid Romaya), nick@vikk.ai. Upwork client name "Nick R."
+- Point of contact: **Nick Romaya** (Nicholas / Walid Romaya), nick@vikk.ai. Upwork client name "Nick R." Press coverage of the July 2026 raise names **Walid Romaya as founder and CEO**. I'm being hired by the CEO.
+- **Funding:** $4.2M total. $700K pre-seed (Aug 2025) and $3.5M seed (announced July 21, 2026). Angel-led; investors include attorneys Ronson Shamoun and Joe Samo. No Series A. Based in Long Beach, CA. Pivoted in 2023 to the consumer legal assistant model.
 
 ## The role (from the Upwork posting)
 

@@ -38,6 +38,8 @@ What shows up for Joseph isn't a phone number from a lead vendor that four other
 
 Thirteen people like Maria picked Joseph in his first month. And here's what he said about it: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.'
 
+Joseph liked it enough that he didn't just advertise. He invested. He's one of the attorneys who put money into our seed round this year, alongside AWS and Meta picking us as one of thirty startups in the country to build on Llama with them.
+
 That's what we built. Half a million Marias have come to Vikk at the worst moment of their week because they had nobody else to ask. One of the reviews just says: 'I had nobody to help me until now.'
 
 We help the Marias understand what's happening to them. And then, when they need you, we put you in the room.
@@ -92,6 +94,22 @@ Vikk is a technology company. It is not a law firm and it is not a lawyer referr
 - Fractional CMO Brian Gomez of Elite Legal Marketing, so the go-to-market was built by someone who markets law firms.
 - Trusted by hundreds of firms, from solo injury attorneys to Kirker Davis and Monge & Associates.
 
+### Momentum (verified, with sources)
+
+- **$4.2 million raised.** A $700K pre-seed closed August 2025 and a $3.5 million seed round announced July 21, 2026. Covered by Law.com, SiliconANGLE, FinSMES, MLex and others.
+- **The lawyers invested.** Named backers include tax attorney Ronson Shamoun, PI attorney Joe Samo (the customer story), healthcare executive Brad Jowell, and Cooper Collins of MagnaSci Ventures, plus other angels across private equity, healthcare, legal services and tech.
+- **AWS + Meta.** One of 30 startups nationwide in the Build with Llama program, with $200K in AWS credits.
+- **Founder-led.** CEO Walid "Nick" Romaya. Long Beach, California. Pivoted in 2023 to the consumer legal assistant that helps people articulate their issue before matching them with attorneys.
+- **Where the money goes.** The consumer assistant, document analysis and generation, the Lawyer Ad Center, the Lawyer Directory, and Vikk Data Hub, an enterprise intelligence product.
+
+How I say it on a call: "We closed a seed round this summer, and the people who wrote checks were attorneys who use the product. Joe Samo, the PI guy in the story, is an investor. AWS and Meta picked us as one of thirty startups in the country to build with them. We're small, we're funded, and we're growing fast."
+
+### Claims I can't make yet
+
+- **"Series A."** There hasn't been one. The rounds are pre-seed and seed. Saying Series A to an attorney who then googles us costs trust for nothing. If a Series A is in progress, Nick can tell me what's public.
+- **"Largest AI legal LLM in the country."** Nothing published supports it, and there are much bigger legal AI companies on the attorney side (Harvey, CoCounsel). What might be true, and what Nick needs to confirm with a number: the most-used **consumer** legal AI assistant in the US. "Half a million people" is the strongest honest version until then.
+- **"The only one."** Say "the first" only if Nick can back it.
+
 ### The mission, in one sentence
 
 Help people understand their legal situation, and when they need a lawyer, connect them with one who actually handles cases like theirs. Both sides win: the person gets help instead of guessing, and the attorney gets a client who already knows why they're calling.
@@ -118,10 +136,13 @@ Help people understand their legal situation, and when they need a lawyer, conne
 - "Referral." Never. Vikk is advertising.
 - Any user count other than 500K+ until Nick confirms. The reviews doc says 120K active.
 
+- Using Joe Samo's testimonial without saying he's an investor. He is. Say it. It's a stronger story anyway, and it keeps the endorsement honest.
+
 ## Still need from Nick
 
-- Founding story: when Vikk started, who founded it, and why. Is there a personal reason? Founders' own legal experience? That's the best opening line if it exists.
-- Nick's own title and how long he's been there.
+- Founding story: Nick is the founder and CEO, and the company pivoted in 2023. Why? What did he see? Is there a personal legal experience behind it? That's the best opening line if it exists.
+- Is a Series A in progress, and what can I say publicly?
+- What's the basis for "largest consumer legal AI"? Users, daily questions, app downloads? Get the number and the comparison.
 - Current user count and daily question volume. "X legal questions a day" is a strong line.
 - How many attorneys are live on the platform today.
 - Any second customer story outside PI.

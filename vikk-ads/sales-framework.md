@@ -127,7 +127,7 @@ Only start this chapter once they've talked. The story is the same every time, b
 2. **The wrong answer she almost got.** ChatGPT, confidently wrong more than half the time. Stanford tested it.
 3. **Somebody on her side.** Vikk asks what state, asks if she's seen a doctor, tells her in plain English not to give that statement yet, and why. First time in two days someone is on her side.
 4. **Then you.** Vikk shows her a few injury attorneys near her. She reads Joseph Samo's profile. She taps Connect. What lands for Joseph isn't a phone number four other firms bought. It's Maria, in her own words. She picked him. She's waiting for him.
-5. **The proof.** Thirteen Marias picked Joseph in his first month. "These weren't people I had to convince."
+5. **The proof.** Thirteen Marias picked Joseph in his first month. "These weren't people I had to convince." He liked it enough to invest in the seed round. AWS and Meta picked Vikk as one of thirty startups to build with.
 6. **The close.** "Half a million Marias have come to Vikk because they had nobody else to ask. We help them understand what's happening. Then, when they need you, we put you in the room. You only pay when she picks you."
 
 Swap Maria for their practice area: the person two nights after being served, the kid googling from the back of a squad car at 1 AM. Same beats.
