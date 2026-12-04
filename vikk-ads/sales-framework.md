@@ -121,17 +121,18 @@ Listen for: shared leads, missed calls, wrong practice area, price volatility, n
 
 Only start this chapter once they've talked. The story is the same every time, but the emphasis comes from what they said in Chapter 2. If they complained about junk calls, lean on the case summary. If they complained about cost swings, lean on no auction. If they complained about missed calls, lean on the consumer choosing them inside the app.
 
-**The shape of it** (full text in `vikk-story.md`). It starts inside their ad budget and ends with them getting picked:
+**The shape of it** (full text in `vikk-story.md`). The argument is intent:
 
-1. **What they're paying for now.** Legal clicks at $100–$300 each, 4–7% conversion, so twenty clicks for one conversation with someone who has five tabs open. LSA leads at $150+, bidding against the billboard firms, ranking docked for a missed call at 9 PM, so now they're funding a 24/7 desk to protect ad spend. Shared leads sold to four other firms.
-2. **The line.** "Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive. Vikk catches them before that."
-3. **What Vikk is.** An AI legal assistant half a million people have used. Instead of googling a lawyer, they ask Vikk. It talks them through their situation, state, treatment, police report, rights, next steps. By the end they know what their situation is and that they need a real attorney.
-4. **The moment.** Vikk shows a few attorneys in their state for that kind of case. They read the profile. They pick you. What lands is a case summary in the consumer's words with the facts pulled out, not a phone number. Show the connect form here.
-5. **The money.** No clicks, no impressions, no bidding. Flat rate per connect by state and practice area, only when a real person picks you.
-6. **The proof.** Samo, thirteen connects in thirty days. "These weren't people I had to convince." He became an investor.
-7. **The close.** "Stop paying for the race. Get picked instead."
+1. **Name the thing they already believe.** The only thing that matters in legal advertising is intent. How badly does this person need a lawyer right now?
+2. **Where their money goes today.** A $100–$300 click from someone about to open four more tabs, 4–7% conversion. LSA: a stranger on the phone, bidding against the biggest firm in town, ranking docked for a missed call at 9 PM. Lead vendors selling the same person to four firms. Real money on people who were never serious, and intake spends the day finding out which.
+3. **The highest-intent moment that exists.** Half a million people on Vikk aren't searching for a lawyer. They're mid-problem, typing it out. "Nobody describes their injury to an AI at eleven at night for fun."
+4. **Vikk doesn't read a keyword, it has a conversation.** State, treatment, police report, existing attorney. By the time it says "talk to a lawyer," it knows what the case is and how serious the person is. So do you.
+5. **The moment.** Profile shows inside that conversation, for that practice area, state and issue. Not next to twelve competitors. They read, they choose. What lands is the case in their words with the facts pulled out. "Already qualified themselves and already picked your firm." Show the connect form here.
+6. **The money.** Every dollar goes to someone actively describing a legal problem. No browsers, no bounces, no auction. Flat rate by state and practice area, only when a real person chooses you.
+7. **The proof.** Samo, thirteen in thirty days. "These weren't people I had to convince." He invested.
+8. **The close.** "Stop paying for people who might need a lawyer. Pay for the ones who just told us they do."
 
-Bend by what they said in Chapter 2: junk calls → longer on the case summary; cost swings → longer on the auction and flat rate; missed calls → longer on being chosen inside the app. Never ran paid ads → start at beat 2.
+Bend by Chapter 2: junk calls → beat 5; cost swings → beat 6; missed calls → "inside the conversation, no race." Never ran paid ads → start at beat 3.
 
 **Working notes:**
 

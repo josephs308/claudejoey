@@ -14,39 +14,35 @@ Everything here is sourced from the docs in `source/`. Things I still need from 
 
 ## The 90-second version (Chapter 4)
 
-Told, not read. It's about their money and where it's going. Every number in it comes from Vikk's Lead Acquisition Matrix or the Samo case study, so I can stand behind all of it.
+Told, not read. The argument is intent. Everything else hangs off it. Numbers come from Vikk's Lead Acquisition Matrix, Media Kit, and the Samo case study.
 
 ---
 
-"Let me tell you why we built this, because it started with the same frustration you just described.
+"You already know the one thing that matters in legal advertising. It's not clicks, it's not impressions, it's not even leads. It's intent. How badly does this person actually need a lawyer, right now?
 
-Think about what you're actually paying for right now. On Google, a legal click runs a hundred to three hundred dollars. One click. Not a call, not a case, a click. And the average law firm converts four to seven percent of those. So you're paying for twenty clicks to get one conversation, and that conversation is with somebody who has five other tabs open and is calling three other firms while they're on hold with you.
+Because that's the whole problem with what you're buying today. A Google click is somebody who typed 'car accident lawyer' and is about to open four more tabs. You pay a hundred to three hundred dollars for that click and four to seven percent of them turn into anything. An LSA lead is better, but it's still a stranger on the phone, you're bidding against the biggest firm in your market for it, and if you miss the call at nine at night Google punishes you. And the lead vendors? They sell the same person to four firms and call it exclusive. You're spending real money every month on people who were never that serious, and your intake team spends their day finding out which ones were.
 
-LSA is a little better, but a raw LSA lead is a hundred and fifty dollars and up, you're bidding against the billboard firms for it, and if you miss the call at nine at night, Google docks your ranking. So now you're paying for a 24/7 intake desk just to protect your ad spend. And when the lead vendor sells you one, you find out later it went to four other firms and whoever dialed first won.
+Here's where Vikk is different, and it's the reason we built it.
 
-Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive.
+Half a million people have come to Vikk, and they're not searching for a lawyer. They're sitting there, in the middle of their problem, typing it out. 'I got rear-ended two days ago. My neck hurts. The insurance company keeps calling me. What do I do?' That is the highest-intent moment that exists. Nobody describes their injury to an AI at eleven at night for fun. They're scared, it's real, and it's happening now.
 
-Vikk catches them before that.
+And Vikk doesn't just read a keyword. It has a conversation. It asks what state they're in. It asks if they were treated. Whether there's a police report. Whether they already have a lawyer. By the time Vikk says 'you should talk to an attorney,' it knows exactly what this case is and exactly how serious this person is. And so do you.
 
-Here's what Vikk is. It's an AI legal assistant that half a million people have used when they have a legal problem and don't know where to start. Instead of googling 'car accident lawyer near me,' they open Vikk and they ask. 'I got rear-ended, my neck hurts, the insurer keeps calling, do I need a lawyer?' And Vikk talks to them. What state. Were you treated. Was there a police report. It explains their rights and tells them what to do next. By the end of that conversation the person knows two things: what their situation is, and that they need a real attorney.
+That's when your profile shows up. Not next to twelve competitors on a search page. Inside that conversation, for that practice area, in that state, for that issue. They read about you. They choose you. And what lands on your desk is the case, in their own words, facts already pulled out: car accident, Illinois, broken arm, treated, no police report, no attorney yet. Your intake person isn't qualifying a stranger. They're calling someone who already qualified themselves and already picked your firm.
 
-That's the moment we put you in front of them. Vikk shows them a few attorneys in their state who handle that kind of case. They read your profile. They pick you.
+Every dollar you spend goes to someone who was actively describing a legal problem. No casual browsers. No clicks from people who bounced. No auction. A flat rate for your state and practice area, and you pay only when a real person with a real case chooses you.
 
-And what lands on your desk is not a phone number. It's a case. A summary in their own words with the facts already pulled out: car accident, Illinois, broken arm, medical treatment, no police report yet, no attorney yet. Your intake person isn't screening a stranger. They're calling someone who already described their case and already chose your firm.
+Joe Samo, PI attorney in Vista, California, turned it on and got thirteen of those in his first thirty days. Thirteen injured people who described their case, read his profile, and picked him. He said, 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.' He liked it so much he invested in the company.
 
-You don't pay for clicks. You don't pay for impressions. You don't bid. You pay a flat rate per connect, set by your state and practice area, and only when a real person picks you.
-
-Joseph Samo, a PI attorney in Vista, California, turned it on and got thirteen of those in his first thirty days. Not thirteen clicks. Thirteen injured people who read his profile and chose him. His words: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.' He liked it enough that he became an investor.
-
-That's the whole idea. Stop paying for the race. Get picked instead."
+That's it. Stop paying for people who might need a lawyer. Pay for the ones who just told us they do."
 
 ---
 
-**Why this version works:** it starts inside their P&L. Every attorney who's run PPC or LSA has felt the click bill, the junk calls, the missed-call penalty, the shared lead. Naming those numbers out loud, from their side, earns the right to tell them what's different. The emotion is anger at waste, and it's theirs, not ours.
+**Why this version works:** every attorney has been burned by low-intent spend and knows it. Leading with intent names the thing they already believe, then shows them a place where intent is higher than anything Google can sell: a person describing their own injury in detail, mid-crisis. The product mechanics (conversation, case summary, consumer chooses, flat rate) all land as proof of intent, not as features.
 
-**Where to bend it:** if they said in Chapter 2 that junk calls are the problem, spend longer on the case summary. If it was cost swings, spend longer on the auction and the flat rate. If it was missed calls, spend longer on the consumer choosing them inside the app, no race. If they've never run paid ads, drop the first two paragraphs and start at "Every one of those channels."
+**Where to bend it:** junk calls → spend longer on "already qualified themselves." Cost swings → longer on the auction and flat rate. Missed calls → longer on being chosen inside the conversation, no race. Never ran paid ads → start at "Half a million people."
 
-**Discipline:** per lead, Vikk is not cheaper than the LSA floor. Don't say it is. Say "you pay for the person who picked you, not for the twenty who didn't."
+**Discipline:** per lead, Vikk is not cheaper than the LSA floor. Don't say it is. Say "every dollar goes to someone who was actively describing a legal problem."
 
 ## The long version (when they lean in)
 
@@ -114,12 +110,12 @@ Help people understand their legal situation, and when they need a lawyer, conne
 
 ## Lines to keep
 
-- "A hundred to three hundred dollars. One click. Not a call, not a case, a click."
-- "Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive."
-- "Vikk catches them before that."
-- "What lands on your desk is not a phone number. It's a case."
-- "You pay for the person who picked you, not for the twenty who didn't."
-- "Stop paying for the race. Get picked instead."
+- "It's not clicks, it's not impressions, it's not even leads. It's intent."
+- "Nobody describes their injury to an AI at eleven at night for fun."
+- "That is the highest-intent moment that exists."
+- "Your intake person isn't qualifying a stranger. They're calling someone who already qualified themselves."
+- "Not next to twelve competitors on a search page. Inside the conversation."
+- "Stop paying for people who might need a lawyer. Pay for the ones who just told us they do."
 - "They're not shopping. They're asking."
 - "What lands on your desk isn't a phone number. It's a case."
 - "You only pay when someone picks you."
