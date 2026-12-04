@@ -16,11 +16,11 @@ Built for the inbound call: an attorney booked a demo, claimed a directory profi
 
 | Ch. | Title | Goal | Must leave with |
 |---|---|---|---|
-| 0 | Before the call | Know them before they say hello | Practice areas, markets, how they advertise now, what triggered the inbound |
-| 1 | The open | Earn the next 20 minutes | Why they reached out, in their words. Agenda agreed. |
-| 2 | Their story | Understand how cases come in today | Current channels, what's working, what isn't, who handles intake |
+| 0 | Before the call | Know them before they say hello | Practice areas, markets, firm size, how they advertise now, inbound trigger |
+| 1 | Rapport | Ease the tension. Two people, not a rep and a prospect. | Something personal I can come back to. They're relaxed and talking. |
+| 2 | The questions | Find the pain. Get them talking as much as possible. | Why they responded, how inbound works today, what they've tried, where it hurts |
 | 3 | Their number | Get their cost per signed case | Lead price, contact rate, sign rate, average case value |
-| 4 | The shift | Show where Vikk sits in the consumer's journey | They've seen a connect: summary, keywords, consumer chose |
+| 4 | Our story | Show where Vikk sits in the consumer's journey | They've seen a connect: summary, keywords, consumer chose |
 | 5 | Fit | Match them to a product and a price | Practice area × state × budget → Banner, Connect, or Directory, with the matrix price |
 | 6 | Side by side | Put their number next to ours | One comparison, cost per case to cost per case, using their sign rate |
 | 7 | The pushback | Handle the six objections before they're raised | Each objection answered once, honestly |
@@ -33,46 +33,89 @@ Built for the inbound call: an attorney booked a demo, claimed a directory profi
 
 *Goal: know them before they say hello. Five minutes, no more.*
 
-- Firm website: practice areas, markets, team size, intake phone or form.
-- Are they running LSA or PPC now? Google their name + city. Look for the "Google Screened" badge.
-- Vikk Legal Directory: claimed or not, Verified or not, reviews.
-- What triggered the inbound: demo request, profile claim, agency referral. Each one opens differently.
-- Pull their row from the matrix: state × their main practice area. Have the number ready.
+What I'm looking up:
 
-**Working notes:** _(to fill in together)_
+- **Practice areas.** Main one and secondary ones. The main one sets the matrix price.
+- **Markets.** City, county, state. Multi-state firms are a different conversation.
+- **Firm size.** Solo, small, established. Decides which Vikk use case I lead with and how much budget is realistic.
+- **How they advertise now.** Google their name + city. Look for the Google Screened badge (LSA), paid results (PPC), directory listings (Avvo, FindLaw, Justia), billboards or TV if it's a big PI shop.
+- **Inbound trigger.** Demo request, profile claim, or agency referral. Each one opens differently. A profile claim means they've already touched the product. A referral means someone vouched for us.
+- **Vikk directory status.** Claimed or not, Verified or not, reviews.
+- **Their matrix row.** State × main practice area. Have the number ready so I never fumble it.
+- **Something personal.** LinkedIn, firm bio, press. Where they went to school, a case they're known for, a cause they support. One thing I can use in Chapter 1.
 
-## Chapter 1 – The open
+**Working notes:**
 
-*Goal: earn the next 20 minutes.*
+- Keep a one-page prep sheet per call in Zoho or a doc: the eight items above, filled in before I dial.
+- If the inbound trigger was a profile claim, pull up their Vikk profile and have it on screen.
 
-- Speed first. The open starts when they raise their hand, not when the call starts.
-- Thank, confirm time, one line on what Vikk is, then hand them the floor: "What made you reach out?"
-- Set the agenda in one sentence: your situation, how Vikk works, whether it fits, numbers.
+## Chapter 1 – Rapport
 
-**Working notes:** _(to fill in together)_
+*Goal: ease the tension. Two people talking, not a rep working a prospect.*
 
-## Chapter 2 – Their story
+Before any business, get to know them a bit. Attorneys get pitched all day and their guard is up the second they hear a sales voice. This chapter is about lowering that.
 
-*Goal: understand how cases come in today.*
+- Open with something real from the prep: where they're based, how long they've been practicing, something on their site or LinkedIn.
+- Crack a joke. Lawyers are people. If there's a natural one about their city, the weather, the time of day, use it. Don't force it.
+- Ask one genuinely curious question about them or the firm. Let them answer fully.
+- Match their pace. Some want two minutes of small talk, some want thirty seconds. Read it and move.
+- The transition out is simple: "Well, I appreciate you taking the time. Let me ask you a few things so I understand where you're at."
 
-- How do new cases find you now? Which channel brings the best ones?
-- What have you tried that didn't work, and why do you think it didn't?
-- Who picks up the phone when a lead comes in? Nights and weekends?
-- What case would you take tomorrow if it walked in? What would you turn away?
+**Working notes:**
 
-**Working notes:** _(to fill in together)_
+- Rapport isn't a box to tick. If it's working, let it run. The best discovery often starts inside the small talk.
+- Never fake it. If I don't know anything about them, say so honestly and ask.
+
+## Chapter 2 – The questions
+
+*Goal: find the pain. Get them talking as much as possible.*
+
+I'm not presenting here. I'm poking. Every answer gets a follow-up. The more they talk, the more I learn and the more invested they get.
+
+**Why they responded**
+
+- "What made you reach out?" / "What caught your eye about Vikk?"
+- "Was there something specific going on at the firm that had you looking?"
+
+**What they're doing for inbound today**
+
+- "How do new cases find you right now?"
+- "Which channel brings in the best cases? Which brings in the most noise?"
+- "Who picks up when a lead comes in? What about nights and weekends?"
+
+**What they've tried before**
+
+- "What have you tried that didn't work?"
+- "Why do you think it didn't?" (This answer tells me how they'll judge us.)
+- "What did a lead cost you on that? What did you actually get for it?"
+
+**Poking for pain**
+
+- "What's the most frustrating part of getting new clients right now?"
+- "If you could fix one thing about your intake tomorrow, what would it be?"
+- "What case would you take in a heartbeat? What do you turn away?"
+- "How many leads do you have to talk to before one turns into a case?"
+
+Listen for: shared leads, missed calls, wrong practice area, price volatility, no time to screen, feast or famine.
+
+**Working notes:**
+
+- Silence is a tool. Ask, then shut up.
+- Write their exact words down. They come back in Chapters 6 and 8: "You said the worst part was screening junk calls. Here's what a Vikk connect looks like when it lands."
+- If they open with "just tell me what it costs," answer honestly with the matrix number, then: "Let me ask you a couple of things so I can tell you whether it's even a fit."
 
 ## Chapter 3 – Their number
 
 *Goal: their cost per signed case, in their words.*
 
+- Flows straight out of Chapter 2. "You said a lead runs you about X. How many of those do you actually reach? How many sign?"
 - Four inputs: what a lead costs, how many you reach, how many sign, what a case is worth.
 - Most attorneys know the first and the last. Help them estimate the middle two.
 - Write it down. This number comes back in Chapter 6.
 
 **Working notes:** _(to fill in together)_
 
-## Chapter 4 – The shift
+## Chapter 4 – Our story
 
 *Goal: show where Vikk sits in the consumer's journey.*
 
