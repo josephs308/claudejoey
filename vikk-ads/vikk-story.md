@@ -14,43 +14,39 @@ Everything here is sourced from the docs in `source/`. Things I still need from 
 
 ## The 90-second version (Chapter 4)
 
-Told, not read. One person at the center. Her name is Maria and she's real; she's the consumer in Vikk's own customer story, details changed for privacy.
+Told, not read. It's about their money and where it's going. Every number in it comes from Vikk's Lead Acquisition Matrix or the Samo case study, so I can stand behind all of it.
 
 ---
 
-"Let me tell you about Maria.
+"Let me tell you why we built this, because it started with the same frustration you just described.
 
-It's 11:47 at night. Two days ago somebody rear-ended her. Her neck still hurts. She hasn't slept right since. And her phone keeps lighting up with the other driver's insurance company, friendly voice, asking her to just give a quick recorded statement so they can 'get this resolved.'
+Think about what you're actually paying for right now. On Google, a legal click runs a hundred to three hundred dollars. One click. Not a call, not a case, a click. And the average law firm converts four to seven percent of those. So you're paying for twenty clicks to get one conversation, and that conversation is with somebody who has five other tabs open and is calling three other firms while they're on hold with you.
 
-She doesn't have a lawyer. She's never had a lawyer. She doesn't know if she even has a case, and the idea of calling a law office and getting told 'sorry, not worth our time' feels worse than the neck.
+LSA is a little better, but a raw LSA lead is a hundred and fifty dollars and up, you're bidding against the billboard firms for it, and if you miss the call at nine at night, Google docks your ranking. So now you're paying for a 24/7 intake desk just to protect your ad spend. And when the lead vendor sells you one, you find out later it went to four other firms and whoever dialed first won.
 
-So she does what everybody does now. She picks up her phone and she asks.
+Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive.
 
-A year ago she'd have asked ChatGPT, and ChatGPT would have confidently told her something wrong. Stanford tested it. More than half the time, wrong. On her neck. On her kids' mom.
+Vikk catches them before that.
 
-Instead she asks Vikk. And Vikk doesn't lecture her. It asks her what state she's in. It asks if she's been seen by a doctor. It tells her, in plain English, don't give that statement yet. Here's why. Here's what to write down tonight. Here's what your rights are in California.
+Here's what Vikk is. It's an AI legal assistant that half a million people have used when they have a legal problem and don't know where to start. Instead of googling 'car accident lawyer near me,' they open Vikk and they ask. 'I got rear-ended, my neck hurts, the insurer keeps calling, do I need a lawyer?' And Vikk talks to them. What state. Were you treated. Was there a police report. It explains their rights and tells them what to do next. By the end of that conversation the person knows two things: what their situation is, and that they need a real attorney.
 
-For the first time in two days, somebody is on her side.
+That's the moment we put you in front of them. Vikk shows them a few attorneys in their state who handle that kind of case. They read your profile. They pick you.
 
-And then Vikk says: you may want to talk to an injury attorney. Here are a few near you. She reads two profiles. One of them is a guy in Vista named Joseph Samo. She reads about him for maybe a minute. She taps Connect.
+And what lands on your desk is not a phone number. It's a case. A summary in their own words with the facts already pulled out: car accident, Illinois, broken arm, medical treatment, no police report yet, no attorney yet. Your intake person isn't screening a stranger. They're calling someone who already described their case and already chose your firm.
 
-What shows up for Joseph isn't a phone number from a lead vendor that four other firms also bought. It's Maria. In her own words. Rear-ended, two days ago, neck, insurer calling, no statement given yet, California. She picked him. She's waiting for him.
+You don't pay for clicks. You don't pay for impressions. You don't bid. You pay a flat rate per connect, set by your state and practice area, and only when a real person picks you.
 
-Thirteen people like Maria picked Joseph in his first month. And here's what he said about it: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.'
+Joseph Samo, a PI attorney in Vista, California, turned it on and got thirteen of those in his first thirty days. Not thirteen clicks. Thirteen injured people who read his profile and chose him. His words: 'These weren't people I had to convince. By the time they reached out, they understood their situation and had already decided they wanted to talk to me.' He liked it enough that he became an investor.
 
-Joseph liked it enough that he didn't just advertise. He invested. He's one of the attorneys who put money into our seed round this year, alongside AWS and Meta picking us as one of thirty startups in the country to build on Llama with them.
-
-That's what we built. Half a million Marias have come to Vikk at the worst moment of their week because they had nobody else to ask. One of the reviews just says: 'I had nobody to help me until now.'
-
-We help the Marias understand what's happening to them. And then, when they need you, we put you in the room.
-
-You only pay when she picks you."
+That's the whole idea. Stop paying for the race. Get picked instead."
 
 ---
 
-**Why this version works:** the attorney has met a hundred Marias. They've also lost a hundred Marias to the insurer's recorded statement and to the firm that answered first. By the time you get to Joseph's quote, they're not evaluating a product. They're thinking about the one that got away last month.
+**Why this version works:** it starts inside their P&L. Every attorney who's run PPC or LSA has felt the click bill, the junk calls, the missed-call penalty, the shared lead. Naming those numbers out loud, from their side, earns the right to tell them what's different. The emotion is anger at waste, and it's theirs, not ours.
 
-**Where to bend it:** If they're family law, Maria becomes the person two nights after being served. Criminal defense, the kid who got pulled over at 1 AM and is googling in the back of the car. Same beats: scared, alone, asking at midnight, finally someone on their side, then you.
+**Where to bend it:** if they said in Chapter 2 that junk calls are the problem, spend longer on the case summary. If it was cost swings, spend longer on the auction and the flat rate. If it was missed calls, spend longer on the consumer choosing them inside the app, no race. If they've never run paid ads, drop the first two paragraphs and start at "Every one of those channels."
+
+**Discipline:** per lead, Vikk is not cheaper than the LSA floor. Don't say it is. Say "you pay for the person who picked you, not for the twenty who didn't."
 
 ## The long version (when they lean in)
 
@@ -118,11 +114,12 @@ Help people understand their legal situation, and when they need a lawyer, conne
 
 ## Lines to keep
 
-- "For the first time in two days, somebody is on her side."
-- "She picked him. She's waiting for him."
-- "We put you in the room."
-- "You only pay when she picks you."
-- "We help the person figure out what's going on. Then we help them find you."
+- "A hundred to three hundred dollars. One click. Not a call, not a case, a click."
+- "Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive."
+- "Vikk catches them before that."
+- "What lands on your desk is not a phone number. It's a case."
+- "You pay for the person who picked you, not for the twenty who didn't."
+- "Stop paying for the race. Get picked instead."
 - "They're not shopping. They're asking."
 - "What lands on your desk isn't a phone number. It's a case."
 - "You only pay when someone picks you."

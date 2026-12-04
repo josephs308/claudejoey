@@ -121,16 +121,17 @@ Listen for: shared leads, missed calls, wrong practice area, price volatility, n
 
 Only start this chapter once they've talked. The story is the same every time, but the emphasis comes from what they said in Chapter 2. If they complained about junk calls, lean on the case summary. If they complained about cost swings, lean on no auction. If they complained about missed calls, lean on the consumer choosing them inside the app.
 
-**The shape of it** (full text in `vikk-story.md`). It's a story about one person, Maria, told in present tense:
+**The shape of it** (full text in `vikk-story.md`). It starts inside their ad budget and ends with them getting picked:
 
-1. **11:47 PM, two days after the crash.** Neck hurts, can't sleep, insurer keeps calling for a recorded statement. No lawyer. Afraid of being told no. So she picks up her phone and asks.
-2. **The wrong answer she almost got.** ChatGPT, confidently wrong more than half the time. Stanford tested it.
-3. **Somebody on her side.** Vikk asks what state, asks if she's seen a doctor, tells her in plain English not to give that statement yet, and why. First time in two days someone is on her side.
-4. **Then you.** Vikk shows her a few injury attorneys near her. She reads Joseph Samo's profile. She taps Connect. What lands for Joseph isn't a phone number four other firms bought. It's Maria, in her own words. She picked him. She's waiting for him.
-5. **The proof.** Thirteen Marias picked Joseph in his first month. "These weren't people I had to convince." He liked it enough to invest in the seed round. AWS and Meta picked Vikk as one of thirty startups to build with.
-6. **The close.** "Half a million Marias have come to Vikk because they had nobody else to ask. We help them understand what's happening. Then, when they need you, we put you in the room. You only pay when she picks you."
+1. **What they're paying for now.** Legal clicks at $100–$300 each, 4–7% conversion, so twenty clicks for one conversation with someone who has five tabs open. LSA leads at $150+, bidding against the billboard firms, ranking docked for a missed call at 9 PM, so now they're funding a 24/7 desk to protect ad spend. Shared leads sold to four other firms.
+2. **The line.** "Every one of those channels catches the person after they've decided to shop. By then it's a race, and the race is expensive. Vikk catches them before that."
+3. **What Vikk is.** An AI legal assistant half a million people have used. Instead of googling a lawyer, they ask Vikk. It talks them through their situation, state, treatment, police report, rights, next steps. By the end they know what their situation is and that they need a real attorney.
+4. **The moment.** Vikk shows a few attorneys in their state for that kind of case. They read the profile. They pick you. What lands is a case summary in the consumer's words with the facts pulled out, not a phone number. Show the connect form here.
+5. **The money.** No clicks, no impressions, no bidding. Flat rate per connect by state and practice area, only when a real person picks you.
+6. **The proof.** Samo, thirteen connects in thirty days. "These weren't people I had to convince." He became an investor.
+7. **The close.** "Stop paying for the race. Get picked instead."
 
-Swap Maria for their practice area: the person two nights after being served, the kid googling from the back of a squad car at 1 AM. Same beats.
+Bend by what they said in Chapter 2: junk calls → longer on the case summary; cost swings → longer on the auction and flat rate; missed calls → longer on being chosen inside the app. Never ran paid ads → start at beat 2.
 
 **Working notes:**
 
