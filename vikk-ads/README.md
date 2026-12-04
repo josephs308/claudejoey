@@ -5,12 +5,15 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 - `README.md` – who/what/where: the brief on the company, the role, the deal, and the timeline.
 - `notes.md` – running notes and ideas. Add to the top as they come.
 - `day-1-with-nick.md` – agenda for the first day: asks, proposals, 30-day plan.
+- `product-and-pricing.md` – cheat sheet built from Vikk's own sales collateral: the three products, plan tiers, the per-connect price matrix, positioning vs Google LSA, social proof, and the list of things the collateral doesn't answer.
+- `source/` – the collateral Nick's team uses (PDFs, landing page redirect, three frames from the product walkthrough video). The 12.6MB walkthrough video itself is not in the repo.
 
 ## The company
 
 - **Vikk** (vikk.ai) is an AI-native legal tech startup. Consumer side: an AI legal-assistance app. Nick says 500,000+ consumers use Vikk to get help with legal issues.
-- **Vikk Ads** is the new B2B product: advertising / visibility placements that put attorneys and law firms in front of those consumers. Options are built around **practice area, market (geo), and budget**.
-- They also run an **attorney directory**. Current top-of-funnel play is a **"claim your profile" campaign** on that directory. Cold email was tried and, in Nick's words, "was awful."
+- **Vikk Ads** is the B2B product: three placements that put attorneys in front of those consumers. **Banner Ads** (monthly, 3 slots per area, card shown beside the chat), **Connect Ads** (pay per connect when a consumer taps "Connect with Legal Pro" and picks the attorney; priced by state × practice area, PI default $230/connect), and the **Legal Directory** (free claim = Verified badge, paid Featured placement). Plan packages run $5,000 / $7,500 / $10,000 in credits. Full detail in `product-and-pricing.md`.
+- Current top-of-funnel play is a **"claim your profile" campaign** on the directory. Cold email was tried and, in Nick's words, "was awful."
+- Each connect arrives with an AI-written case summary, auto-detected keywords, and optional structured intake fields (injury type, at fault, treated by a doctor, etc.). This is the asset the lead-specificity idea builds on.
 - CRM is **Zoho CRM**. Closed accounts get handed to Customer Success.
 - Point of contact: **Nick Romaya** (Nicholas / Walid Romaya), nick@vikk.ai. Upwork client name "Nick R."
 
@@ -43,12 +46,13 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 | Dec 1 | Zoom call (invite from nick@vikk.ai). Afterward Nick proposes commission-only to start, salary after first lawyer replies. |
 | Dec 3 | Nick sends Upwork offer: $25/hr + 30% commission. "Excited to start on Monday." |
 
-**Start date: Monday, Dec 7, 2026** (per Nick's Dec 3 message).
+**Start date: Monday, Dec 8, 2026** (per Nick's Dec 3 message, "excited to start on Monday").
 
 ## Open items / things still owed by Nick
 
-- Current sales scripts and sales data (promised Oct 27).
+- Current sales scripts and sales data (promised Oct 27). Collateral received Dec 4 (see `source/`), but no scripts or close-rate data yet.
 - Demo and training session (promised Oct 27).
+- Answers to the pricing gaps in `product-and-pricing.md`: Banner Ad price, Featured directory price, credits-to-dollars, whether the matrix is current ($230 vs $320 for CA PI), minimum commitment, exclusivity on connects.
 - Confirmation of exactly what the 30% commission is calculated on (first month? lifetime? gross or net?). Not spelled out anywhere in writing yet.
 - Zoho CRM access.
 - Clarity on how leads are routed between Joey and EJ.

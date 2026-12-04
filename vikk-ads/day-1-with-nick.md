@@ -11,25 +11,29 @@ Order matters. Ask for what I need first. Then present. End with a 30-day plan s
 1. **Scripts and sales data** he promised Oct 27. Current pitch, demo flow, objection handling, and whatever close-rate or lead-volume numbers exist.
 2. **Zoho CRM access** and a walk-through of the pipeline stages, required fields, and how handoff to Customer Success is logged.
 3. **Lead routing.** How inbound gets split between me and EJ. Round robin, by practice area, by market, or first-to-claim. I want this settled before the first lead lands.
-4. **Pricing and packaging.** The actual price list, what's negotiable, and what the minimum commitment is. I can't quote without it.
+4. **Pricing gaps.** I have the plan tiers ($5k/$7.5k/$10k) and the per-connect matrix. Still need: Banner Ad monthly price per slot, Featured directory price, whether 1 credit = $1 and credits buy connects at matrix rates, minimum commitment, what's negotiable, and refund policy on bad connects. Also: **the customer story has CA PI at $230 but the matrix says $320. Which is live?**
 5. **Commission definition in writing.** 30% of what: first month, first 3 months, lifetime? Gross or net of ad spend? When is it paid out, and what happens on churn or refund? Keep this short and friendly. It's a clarification, not a renegotiation.
-6. **A demo account** or sandbox so I can show the attorney-facing product live.
+6. **A demo account** or sandbox so I can show the attorney-facing product live. The walkthrough video shows the consumer side well; I need to see the attorney dashboard (targeting, ad limits, what a connect looks like when it lands).
 7. **Who else is on the team** and who I go to for product, CS, and billing questions.
+8. **The approved answer to "is this lead exclusive?"** The consumer can pick up to 5 attorneys on the connect form. I want Nick's language for that before an attorney asks me.
 
 ---
 
 ## Part 2 – What I want to present
 
-### 1. Price leads by specificity
+### 1. Price connects on a third axis: case facts
 
-Core idea: the more specific the case type, the higher the price. Vikk's AI is already collecting the facts that make a lead specific. That's the asset nobody else in legal lead gen has.
+Open with credit: "You already price by practice area and state. PI in California is $320, wills and estates in Mississippi is $40. That's smart. I want to add one more layer."
 
-- Three-tier draft: Visibility (placement by practice area + market), Qualified (hard filters), Case-matched (AI-gathered case facts).
-- Higher tier = higher price per lead, lower volume. Attorneys mix tiers by budget.
-- Directly answers "I tried online ads and it didn't work." They bought volume. We sell precision.
-- Ask: can I see what case data the AI captures today, and what we're allowed to share pre-retention?
+- The connect form already generates a case summary, auto-detects keywords (Broken Arm, Medical Assistance, Police Report...), and has structured per-case-type fields (injury type, doctor treatment, at fault, has an attorney already). **Nobody is pricing on that data yet.**
+- Proposal: **Premium Connect.** The attorney sets filters per practice area (PI example: physical injury confirmed, received medical treatment, not at fault, no current attorney). A connect that clears the filters is billed at the matrix rate plus an uplift. One that doesn't is billed at standard or routed elsewhere. Attorney chooses.
+- Why attorneys will pay it: a PI firm would rather pay $400 for one connect it will sign than $320 each for three it has to screen. Same logic a firm already uses when it picks LSA job types.
+- Why it's good for Vikk: higher revenue per connect on the best cases, and the filter data tells the growth team which consumer facts actually drive attorney demand.
+- Small first step: pick PI only, pick three fields, run it with two or three existing PI customers for 30 days.
 
-Full write-up in `notes.md`.
+Ask: what does the attorney receive today per connect (summary + keywords + fields, or just contact)? And what can be shared pre-retention under bar rules state by state?
+
+Full write-up in `notes.md` and the product detail in `product-and-pricing.md`.
 
 ### 2. Speed-to-lead on inbound
 
@@ -53,8 +57,9 @@ Nick said cold email was awful and claim-your-profile is the new play. The claim
 
 Attorneys don't buy ads. They buy cases. Every pitch should land on one number: what a signed case costs them with Vikk versus what it costs them now.
 
-- Build a one-page calculator: lead price, contact rate, sign rate, average case value. Plug in their numbers on the call.
-- I've sold Google Local Services Ads to law firms. Attorneys already know that cost-per-lead math. Position Vikk as the next step up: pre-qualified intent instead of a search click.
+- Build a one-page calculator: connect price (from the matrix), contact rate, sign rate, average case value. Plug in their numbers on the call.
+- Worked example from the Samo case study: 13 connects, $2,990 in month one. At a 30% sign rate that is about 4 PI cases, roughly $750 per signed case. Vikk's own matrix deck puts an LSA PI lead at $150+ before the firm screens it.
+- I've sold Google Local Services Ads to law firms. Attorneys already know that cost-per-lead math. Don't trash LSA. Position Vikk as the layer before search, with a case summary attached, additive to what they run today.
 
 ### 5. Feedback loop to the growth team
 
@@ -72,8 +77,8 @@ Nick's bar for turning on salary was "any kind of progression, doesn't have to b
 | Week | Target |
 |---|---|
 | 1 | Onboarded. CRM live. Scripts reviewed. First demos booked. Speed-to-lead SLA running. |
-| 2 | 10+ discovery calls run. Objection log started. Case-data questions answered. |
-| 3 | First closed accounts. Specificity pricing draft shared with Nick. |
+| 2 | 10+ discovery calls run. Objection log started. Case-data questions answered. Warm list of agencies from my LSA network started (20% rev share program). |
+| 3 | First closed accounts. Premium Connect pilot proposal shared with Nick. |
 | 4 | Review: close rate, time-to-first-touch, pipeline value. Decide what to double down on. |
 
 ---

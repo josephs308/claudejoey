@@ -4,6 +4,21 @@ Newest at the top. Date each entry.
 
 ---
 
+## 2026-12-04 – Went through the sales collateral (15 files from Nick's deck folder)
+
+Everything is summarized in `product-and-pricing.md`. What changed in my thinking:
+
+- **Vikk already prices leads by specificity, on two axes.** The Connect Ads matrix sets a price per connect by **state × practice area** (PI default $230, CA $320, DC $340; wills & estates $45; pro bono $25 flat). So "more specific = higher cost" is not a new idea to them. It is how they already price. My pitch to Nick needs to be about the **third axis**: case facts *within* a practice area.
+- **The data for that third axis already exists in the product.** The walkthrough video shows the connect form generating an editable "My Legal Matter" summary, **auto-detected keywords** (Car Accident, Illinois, Broken Arm, Medical Assistance, Police Report, Insurance...), and **structured intake fields per case type** (injury type, doctor treatment, at fault, incident date, accident type, already has an attorney). Nobody is pricing on those fields yet, as far as the collateral shows. That is the opening.
+- **Reframe the tiers.** Old draft was Visibility / Qualified / Case-matched. Better to map to what exists: Banner Ad = visibility, standard Connect = practice area + state (today's matrix), **Premium Connect** = standard price plus an uplift when the case clears attorney-set thresholds (e.g. PI: injury confirmed + medical treatment + not at fault + no attorney yet). Attorney sets the filters; Vikk charges more for a connect that matches them and routes non-matching connects at the standard rate or not at all.
+- **Pricing discrepancy to raise.** Customer story has Joseph Samo (Vista, CA) at $230/connect. The matrix says CA PI is $320. Need to know which is live before I quote anyone in California.
+- **Cost-per-case math now has real inputs.** Samo: 13 connects, $2,990 in month one. At a 30% sign rate that's ~4 PI cases for $2,990, about $750 per signed case. An LSA PI lead in SoCal runs $150+ before the firm's own intake does the screening. That comparison is the pitch.
+- **"Exclusive" is a trap question.** The consumer can select up to 5 attorneys on the connect form. The Vikk line is "the consumer chooses you," which is true and better than a blind shared lead, but it is not exclusive. Need Nick's approved answer.
+- **Scale numbers don't agree across docs.** Ads collateral says 500K+ users. Consumer Reviews doc says 120,000+ active users, 3,000+ reviews. Use 500K+ (Nick's number) but know the gap.
+- **Agency channel is real.** Up to 20% rev share for agencies. Agencies I know from the LSA world are a warm list worth building in week two.
+
+---
+
 ## 2026-12-04 – Day 1 prep
 
 Drafted `day-1-with-nick.md`: what to ask for, what to present, and a 30-day plan. New ideas added alongside lead specificity:
@@ -45,3 +60,5 @@ Higher tiers = higher price per lead and lower volume. Attorneys can mix tiers b
 - Make sure the directory "claim your profile" flow captures the attorney's own specificity preferences (what cases they want, what they will not take). That becomes the matching criteria.
 
 **Next step:** raise this with Nick in week one. Ask for the current packaging and price list first so the proposal slots into what exists rather than replacing it.
+
+**Update 2026-12-04:** got the price list. Vikk already prices by practice area × state. The proposal is now a third axis (case facts within a practice area) using the intake fields the connect form already collects. See the 2026-12-04 collateral entry above and `product-and-pricing.md`.
