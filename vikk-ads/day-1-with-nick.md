@@ -17,6 +17,13 @@ Order matters. Ask for what I need first. Then present. End with a 30-day plan s
 7. **A demo account** or sandbox so I can show the attorney-facing product live. The walkthrough video shows the consumer side well; I need to see the attorney dashboard (targeting, ad limits, what a connect looks like when it lands).
 8. **Who else is on the team** and who I go to for product, CS, and billing questions.
 9. **The approved answer to "is this lead exclusive?"** Consumers see up to five attorneys, and the demo shows one case sent to three at once. I want Nick's language for that before an attorney asks me.
+10. **What the attorney actually receives per connect.** The full case summary, the auto-detected keywords, and the intake fields? Or just name and contact? This decides how I describe a connect on every call.
+11. **What can be shared before retention under bar rules**, state by state. Who at Vikk owns that answer, and is there a written position I can point to?
+12. **Which user number is current.** The Ads decks say 500K+. The Consumer Reviews doc says 120,000+ active. I want one number and what it measures.
+13. **The founding story.** You're the founder and CEO and the company pivoted in 2023. Why? Was there a personal legal experience behind it? If there is, it's the best opening line I could have.
+14. **Series A.** Is one in progress, and what am I allowed to say publicly? Right now I'll say seed.
+15. **"Largest consumer legal AI."** Is there a number behind that claim: users, daily questions, downloads? If so I'll use it. If not I won't say it.
+16. **Has Cooley reviewed the pricing model** against lawyer-referral-service rules? Matters for how I describe per-connect pricing, and it matters a lot before I pitch any case-fact pricing idea.
 
 ---
 
