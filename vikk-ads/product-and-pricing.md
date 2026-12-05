@@ -146,7 +146,7 @@ Fine print to respect: "Results are specific to this advertiser and don't guaran
 
 ### What the collateral does NOT tell me (ASK list)
 
-1. Banner Ad monthly price, per slot per area.
+1. Banner Ad monthly price, per slot per area. And what counts as billable on a banner: the profile page has "Show Website," "Show Phone," and "Message Attorney." If a consumer clicks the banner and reveals the phone number or website, is that charged? Credit deduction or covered by the placement fee? Same for the directory.
 2. Legal Directory "Featured" price.
 3. Do plan credits = dollars? Do they buy connects at the matrix rate?
 4. Is issue-level targeting live? The Media Kit says profiles appear "based on practice area, location, and the specific legal issue being discussed." If an attorney can already target "truck accidents" inside PI, that changes the Premium Connect pitch.
