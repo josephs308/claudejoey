@@ -21,7 +21,7 @@ Order matters. Ask for what I need first. Then present. End with a 30-day plan s
 11. **What can be shared before retention under bar rules**, state by state. Who at Vikk owns that answer, and is there a written position I can point to?
 12. **Which user number is current.** The Ads decks say 500K+. The Consumer Reviews doc says 120,000+ active. I want one number and what it measures.
 13. **The founding story.** You're the founder and CEO and the company pivoted in 2023. Why? Was there a personal legal experience behind it? If there is, it's the best opening line I could have.
-14. **Series A.** Is one in progress, and what am I allowed to say publicly? Right now I'll say seed.
+14. **Fundraising.** Where does it stand, and what phrasing is okay with attorneys before anything closes? Until told otherwise I say "seed round this summer" and nothing more.
 15. **"Largest consumer legal AI."** Is there a number behind that claim: users, daily questions, downloads? If so I'll use it. If not I won't say it.
 16. **Has Cooley reviewed the pricing model** against lawyer-referral-service rules? Matters for how I describe per-connect pricing, and it matters a lot before I pitch any case-fact pricing idea.
 
@@ -97,6 +97,7 @@ Nick's bar for turning on salary was "any kind of progression, doesn't have to b
 
 - The other rep, EJ, is commission-only and Nick isn't sure about him. Don't bring it up. Just outperform.
 - "Founding" is in the title. If this goes well, the path to full-time is stated in the posting. Worth raising at the 30-day review, not on day 1.
+- If the company's funding picture changes, salary budget and headcount open up, and the founding AE already in the seat is first in line. Get a feel for timing, casually. That's when to tie the full-time conversation to a date.
 - I found a handful of typos and copy-paste errors in the collateral (list at the bottom of `product-and-pricing.md`). Hand it over casually in week one as a quick win.
 - Accept the Upwork offer before Monday. It expires Dec 10 and hours only count once the contract is active.
 - Nick moves fast and informally. Keep written follow-ups short and confirm anything about money in writing.

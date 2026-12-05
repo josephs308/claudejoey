@@ -134,7 +134,7 @@ Help people understand their legal situation, and when they need a lawyer, conne
 ## Still need from Nick
 
 - Founding story: Nick is the founder and CEO, and the company pivoted in 2023. Why? What did he see? Is there a personal legal experience behind it? That's the best opening line if it exists.
-- Is a Series A in progress, and what can I say publicly?
+- Fundraising: what phrasing is okay with attorneys, and when does it change?
 - What's the basis for "largest consumer legal AI"? Users, daily questions, app downloads? Get the number and the comparison.
 - Current user count and daily question volume. "X legal questions a day" is a strong line.
 - How many attorneys are live on the platform today.
