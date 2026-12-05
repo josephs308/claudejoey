@@ -58,7 +58,7 @@ Sign-up path: vikk.ai/ad-center/ (attorneys), also ad.vikk.ai. Agencies: vikk.ai
 | Scale Your Growth ("Most Popular") | **$7,500** | 7,500 | +35% | Priority placement | AM, white-glove onboarding, monthly strategy calls |
 | Dominance Plan ("Best Value") | **$10,000** | 10,000 | +40% | Featured placement | Same as Scale |
 
-All three include "sponsored placement in AI conversations." **1 credit appears to equal $1** (5,000 credits for $5,000). **ASK** to confirm, and whether credits are spent on connects at the matrix rate below, on Banner Ads, or both.
+All three include "sponsored placement in AI conversations." **1 credit = $1.** So the bonus is 1,500 extra credits on Activate, 2,625 on Scale, 4,000 on Dominance. **ASK** whether credits are spent on connects at the matrix rate below, on Banner Ads, or both.
 
 ### Per-connect price matrix (Connect_Ads_Lead_Pricing.pdf)
 
@@ -152,7 +152,12 @@ Fine print to respect: "Results are specific to this advertiser and don't guaran
 4. Is issue-level targeting live? The Media Kit says profiles appear "based on practice area, location, and the specific legal issue being discussed." If an attorney can already target "truck accidents" inside PI, that changes the Premium Connect pitch.
 5. Minimum commitment / contract length. Is a plan a one-time credit purchase or a monthly subscription?
 6. Can an attorney buy connects without a plan (pay-as-you-go), and at what budget floor?
-7. Refund / credit policy on a bad connect (wrong practice area, spam, out of state).
+7. **Refunds and quitting.** A firm buys Activate Growth, $5,000 up front. Three weeks in they've had two connects, or the connects were junk, and they want out. Do they get their money back? Unused credits refunded, or credited only, or gone? Is there a cancellation window? This is the first question a skeptical attorney asks after the price, and I need the real answer, not a guess.
+   - Do unused credits expire? After how long?
+   - Can a firm pause a campaign and keep its credits?
+   - Bad connect (wrong practice area, out of state, spam, no response from consumer): is the connect credited back, and who decides?
+   - Is there any volume guarantee or minimum connects per month? If not, what do we say when they ask?
+   - Can they start smaller than $5,000 to test it?
 8. What exactly the attorney receives per connect: the full "My Legal Matter" summary + keywords + structured fields? Or just name and contact?
 9. Exclusivity: when a consumer selects 3 attorneys, do all 3 pay? How do I position that?
 10. What does the attorney dashboard look like (targeting, ad limits, reporting)?

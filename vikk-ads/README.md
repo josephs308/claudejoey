@@ -55,7 +55,7 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 
 - Current sales scripts and sales data (promised Oct 27). Collateral received Dec 4 (see `source/`), but no scripts or close-rate data yet.
 - Demo and training session (promised Oct 27).
-- Answers to the pricing gaps in `product-and-pricing.md`: Banner Ad price, Featured directory price, credits-to-dollars, whether issue-level targeting is live, minimum commitment, exclusivity on connects.
+- Answers to the pricing gaps in `product-and-pricing.md`: Banner Ad price, Featured directory price, whether issue-level targeting is live, minimum commitment, exclusivity on connects, and **the refund / cancellation policy** when a firm isn't getting leads or isn't happy with them.
 - Confirmation of exactly what the 30% commission is calculated on (first month? lifetime? gross or net?). Not spelled out anywhere in writing yet.
 - Zoho CRM access.
 - Clarity on how leads are routed between Joey and EJ.
