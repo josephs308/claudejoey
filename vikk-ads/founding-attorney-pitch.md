@@ -25,7 +25,23 @@ So the frame is: **"You're not buying leads this month. You're taking a position
 
 ---
 
-## The talk track (fits into Chapter 5 or Chapter 8)
+## Two markets, two talk tracks
+
+Before the call, check the dashboard for their market and practice area. Which situation am I in?
+
+**Empty market: nobody live, connects going unanswered.** This is the easy one. Lead with the number.
+
+"Let me show you something. Last month in Austin, ten people came to Vikk, described a DUI, and asked to talk to a lawyer. We didn't have a single DUI attorney live in Austin. Ten people who asked for exactly what you do, and nobody answered them.
+
+Those could all have been yours. Not split with anyone. Not an auction. Ten people who already told us what happened, already asked for a lawyer, and would have read your profile and picked you because you were the one there.
+
+That's what I'm offering. Not a promise of volume someday. The volume that's already here and going to nobody. You'd be the first DUI attorney in Austin on the platform, and until someone else shows up, every one of those is yours."
+
+Then the founding terms, then the ask. Don't say "starts slow" in an empty market. It doesn't.
+
+**Occupied market: two or three firms already live.** Position first, volume builds.
+
+
 
 "I want to be straight with you about volume, because every lead vendor you've worked with has lied to you about it and I'm not going to.
 
@@ -47,7 +63,7 @@ Starts slow. Builds. You're first. That's the deal."
 
 Three things, and all three come from Nick:
 
-1. **A real number.** "About X connects a week in your market" has to be true. I need read access to connect volume by state and practice area, or a weekly number from Nick I can quote. If I make it up, the whole pitch dies the first time an attorney checks.
+1. **A real number, by market.** "Last month in Austin, ten DUI connects, zero sold" has to be true. I need the dashboard, or a weekly export by state, city, practice area, and sold/unsold. If I make it up, the whole pitch dies the first time an attorney checks. Day 1 ask #1.
 2. **A real founding benefit.** Something an early attorney gets that a later one won't. Options, cheapest for Vikk first:
    - **Rate lock.** Their per-connect price stays at today's matrix rate for 12 months even if the matrix goes up.
    - **Founding bonus credits.** On top of the plan bonus. Even 10% more makes "early" tangible.
@@ -76,5 +92,7 @@ Why he might push back: he may not want to say "slow" out loud. The answer is th
 
 - Don't say "slow" so many times they decide to wait. One honest sentence, then straight into why early wins.
 - Don't promise what the volume will be in six months. Say "growing," show the user numbers, stop there.
-- Don't invent the weekly connect number. Get it or don't quote one.
+- Don't invent the market number. Get it from the dashboard or don't quote one.
+- Quote their market only. Never platform-wide unsold numbers. "We have unanswered demand in Austin" is a pitch. "Most of our leads go unsold" is a confession.
+- Confirm what "unsold" means before I lean on it: no attorney live, or attorneys live who didn't respond. Different problems, different pitches.
 - "Flagship," "founding," "first in your market." Not "beta," not "test," not "pilot." Those words mean "unfinished."

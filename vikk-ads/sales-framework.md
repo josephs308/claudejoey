@@ -42,6 +42,7 @@ What I'm looking up:
 - **Inbound trigger.** Demo request, profile claim, or agency referral. Each one opens differently. A profile claim means they've already touched the product. A referral means someone vouched for us.
 - **Vikk directory status.** Claimed or not, Verified or not, reviews.
 - **Their matrix row.** State × main practice area. Have the number ready so I never fumble it.
+- **Their market on the dashboard.** Connects in their city and practice area last 30 days, and how many went unanswered. If it's an empty market, this number opens Chapter 4.
 - **Something personal.** LinkedIn, firm bio, press. Where they went to school, a case they're known for, a cause they support. One thing I can use in Chapter 1.
 
 **Working notes:**
