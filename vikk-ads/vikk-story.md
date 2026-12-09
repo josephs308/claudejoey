@@ -12,7 +12,57 @@ Everything here is sourced from the docs in `source/`. Things I still need from 
 
 ---
 
-## The 90-second version (Chapter 4)
+## Picking the version
+
+Chapter 2 tells me which story to tell. Three versions, same facts, different front door:
+
+| Version | Lead with | Use when they said |
+|---|---|---|
+| **Built for the lawyer** | The disconnect between searching and a directory | Shared leads, junk calls, burned by vendors |
+| **Built for the consumer** | Trust built over a long conversation transfers to the connect | They talk about confused callers, or they've never run paid ads |
+| **Intent** | What they're paying for vs. what intent actually looks like | Cost swings, auction fatigue, "leads don't convert" |
+
+All three end the same way: the connect form, Samo, the close.
+
+---
+
+## Version 1: Built for the lawyer
+
+"We built Vikk because of a disconnect we kept seeing between how people look for lawyers online and what they actually get.
+
+Think about LegalMatch, or Avvo, or any directory. Somebody lands on a page, picks a category, fills in a form, and now they're a lead. You get a name and a phone number. You don't know what happened to them. You don't know if it's a case. And you don't know how many other firms got the same form. The person spent ninety seconds on that site. There's no relationship there, with the site or with you.
+
+Vikk is a different kind of interaction. The person doesn't fill in a form. They have a conversation. They describe what happened, in their own words, and Vikk asks questions back. What state. Were you treated. Is there a police report. Do you already have a lawyer. They spend real time inside that, and by the end of it they understand their situation, and so does Vikk.
+
+So when that person says 'I want to talk to a lawyer,' it's not a form fill. It's somebody who has already worked through their problem out loud, already decided they need an attorney, and is now reading your profile and choosing you. What lands on your desk is the case, not a phone number.
+
+We solve the first part of their problem, understanding what's going on. Then we connect them with the person who can solve the rest of it. That's you. And because of everything that happened before they got to you, the intent is a different level from anything a directory can produce.
+
+[Connect form. Samo. Close.]"
+
+---
+
+## Version 2: Built for the consumer
+
+"We built Vikk for the person on the other end of your phone, and I'll tell you why that matters to you.
+
+There are millions of people with a legal problem who never call a lawyer. They don't know if they have a case. They don't know what it costs to ask. They're embarrassed, or scared of being told no. They want to understand what's happening before they spend money on anyone. And there was nowhere for them to go that would just talk to them.
+
+So that's what Vikk is. A person opens it and says 'I got rear-ended, my neck hurts, the insurer keeps calling, what do I do?' And Vikk talks to them. Explains their rights in their state. Asks the questions a good intake person would ask. Tells them what to write down tonight. Helps them get clear.
+
+Here's the part that matters to you. The whole time that's happening, the person is building trust. Every answer that makes sense to them, every question Vikk asks that shows it understood, that trust goes up. By the end of the conversation they trust the thing they've been talking to.
+
+And then Vikk says, 'you may want to talk to an attorney, here are a few near you who handle this.' The person is going to trust that the same way they trusted everything else. They're not going to go open five more tabs. They've found their answer, and now they're choosing the lawyer that answer pointed to. They read your profile. They pick you.
+
+Compare that to LSA. Somebody googles, sees a phone number, dials. If you don't pick up they dial the next one. There's no trust, no relationship, no commitment. They're going down a list. A Vikk connect is somebody who spent [X minutes] working through their problem and then chose you. That's a completely different person on the phone.
+
+[Connect form. Samo. Close.]"
+
+**Number to confirm with Nick:** average conversation length before a connect. If it's genuinely long, say the number. If I don't have it, say "real time" and leave it.
+
+---
+
+## Version 3: Intent
 
 Told, not read. The argument is intent. Everything else hangs off it. Numbers come from Vikk's Lead Acquisition Matrix, Media Kit, and the Samo case study.
 
@@ -133,7 +183,7 @@ Help people understand their legal situation, and when they need a lawyer, conne
 
 ## Still need from Nick
 
-- Founding story: Nick is the founder and CEO, and the company pivoted in 2023. Why? What did he see? Is there a personal legal experience behind it? That's the best opening line if it exists.
+- **The origin story, properly.** Nick told it on one of our calls and I didn't retain it. Ask for the Zoom recording or transcript of the Oct 27 and Dec 1 calls (both were on his Zoom with notes on). What I half remember: it started as something called Vikktoria, was meant to be a directory, and became the assistant. Why the pivot, what he saw, whether there's a personal legal experience behind it. If there is, that becomes the first line of Version 1 or 2.
 - Fundraising: what phrasing is okay with attorneys, and when does it change?
 - What's the basis for "largest consumer legal AI"? Users, daily questions, app downloads? Get the number and the comparison.
 - Current user count and daily question volume. "X legal questions a day" is a strong line.

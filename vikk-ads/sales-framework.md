@@ -71,39 +71,69 @@ Before any business, get to know them a bit. Attorneys get pitched all day and t
 
 *Goal: find the pain. Get them talking as much as possible.*
 
-I'm not presenting here. I'm poking. Every answer gets a follow-up. The more they talk, the more I learn and the more invested they get.
+This is a bank, not a checklist. I don't ask all of them and I don't ask them in order. I pick based on what they've already said, and every answer gets a follow-up. The bank runs wide to narrow: who they are, how the firm works, where cases come from, what they've tried, where it hurts. By the end I should be able to describe their firm's mechanics back to them better than they described it to me.
 
-**Why they responded**
+**A. The firm: who they are and how it runs**
 
-- "What made you reach out?" / "What caught your eye about Vikk?"
-- "Was there something specific going on at the firm that had you looking?"
+- "Tell me about the firm. How long have you been at it, and how did you end up in [practice area]?"
+- "How big is the team? Who's doing what?"
+- "What does a good month look like? How many new matters?"
+- "What's the case you love to get? What's the one you turn away?"
+- "Who answers the phone when a new client calls? What happens after that?"
+- "Walk me through intake. Someone calls at 2 PM on a Tuesday. Then what?"
+- "What about 9 PM on a Saturday?"
+- "How fast do you usually get back to a new inquiry?"
+- "Who decides whether to take a case, and how long does that take?"
 
-**What they're doing for inbound today**
+**B. Where cases come from today**
 
-- "How do new cases find you right now?"
-- "Which channel brings in the best cases? Which brings in the most noise?"
-- "Who picks up when a lead comes in? What about nights and weekends?"
+- "How do new clients find you right now?"
+- "If you had to rank your sources, what's number one? What's the one you'd drop tomorrow?"
+- "How much of it is referrals versus marketing you pay for?"
+- "What are you spending a month on marketing, roughly?"
+- "Do you work with an agency or do it in-house?"
+- "Is there a marketing person, or is it you between client calls?"
 
-**What they've tried before**
+**C. What they've tried, channel by channel**
 
-- "What have you tried that didn't work?"
-- "Why do you think it didn't?" (This answer tells me how they'll judge us.)
-- "What did a lead cost you on that? What did you actually get for it?"
+Go one at a time. Each one gets three questions: did you try it, what happened, why do you think that was.
 
-**Poking for pain**
+- **LSA / Google Screened.** "Have you run Local Services Ads? What did a lead run you? How many turned into cases? What was the worst part?" (Listen for: missed-call penalties, disputes over bad leads, bidding against big firms, 24/7 phone coverage.)
+- **PPC / Google Ads.** "Ever run search ads? What were clicks costing? Did you manage it or did an agency?" (Listen for: cost per click, wasted spend, no attribution.)
+- **Directories.** "LegalMatch, Avvo, FindLaw, Justia, Nolo, Martindale. Which ones have you paid for? What did you get?" (Listen for: shared leads, pay-for-placement with no results, long contracts.)
+- **Lead vendors.** "Ever bought leads from a vendor? Were they exclusive? Did they turn out to be?" (Listen for: same lead sold to five firms, race to dial.)
+- **Social, TV, billboards, radio.** "Anything offline or on social? Could you tell what it brought in?" (Listen for: zero attribution.)
+- **SEO / website.** "Does the website bring in cases on its own? Who built it?"
+- "Of all of that, what actually worked? And what did you cancel?"
+
+**D. Exposing the pain**
 
 - "What's the most frustrating part of getting new clients right now?"
+- "When a lead doesn't turn into a case, what's usually the reason?"
+- "How many inquiries do you talk to before one signs?"
+- "What does a lead cost you today, all in, once you count the time to screen it?"
+- "Have you ever paid for a lead and found out it went to other firms too?"
+- "Ever lost a case because somebody else called back first?"
 - "If you could fix one thing about your intake tomorrow, what would it be?"
-- "What case would you take in a heartbeat? What do you turn away?"
-- "How many leads do you have to talk to before one turns into a case?"
+- "What would it take for you to trust a new lead source?"
 
-Listen for: shared leads, missed calls, wrong practice area, price volatility, no time to screen, feast or famine.
+**What I'm listening for**, because it picks the story version in Chapter 4:
+
+| They say | It means | Story version |
+|---|---|---|
+| Shared leads, race to dial, "it went to four firms" | Burned by vendors | Built for the lawyer |
+| Junk calls, time screening, wrong practice area | Intake pain | Built for the lawyer, lean on the case summary |
+| Price swings, bidding, can't predict spend | Auction fatigue | Intent version, lean on flat rate |
+| "People call confused, don't know what they need" | Consumer-side empathy | Built for the consumer |
+| "I don't have time for marketing" | Ops load | Built for the consumer, lean on trust transfer |
+| Never run paid ads | No channel scar tissue | Built for the consumer, skip the comparisons |
 
 **Working notes:**
 
 - Silence is a tool. Ask, then shut up.
-- Write their exact words down. They come back in Chapters 6 and 8: "You said the worst part was screening junk calls. Here's what a Vikk connect looks like when it lands."
-- If they open with "just tell me what it costs," answer honestly with the matrix number, then: "Let me ask you a couple of things so I can tell you whether it's even a fit."
+- Write their exact words down. They come back in Chapters 4, 6 and 8: "You said the worst part was screening junk calls. Here's what a connect looks like when it lands."
+- If they open with "just tell me what it costs," answer honestly with their matrix number, then: "Let me ask you a couple of things so I can tell you whether it's even a fit."
+- Section C is where my LSA background pays. I can say "yeah, the missed-call thing is brutal" and mean it.
 
 ## Chapter 3 – Their number
 
