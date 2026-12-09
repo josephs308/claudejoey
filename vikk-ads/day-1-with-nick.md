@@ -72,7 +72,11 @@ Attorneys don't buy ads. They buy cases. Every pitch should land on one number: 
 - Worked example from the Samo case study: 13 connects, $2,990 in month one. If 30% sign, that is about 4 PI cases, roughly $750 per signed case. Use the firm's own LSA sign rate for the comparison. Per lead, Vikk is not cheaper than the "$150+" LSA figure in Vikk's own deck, so sell quality and intake time, not price.
 - I've sold Google Local Services Ads to law firms. Attorneys already know that cost-per-lead math. Don't trash LSA. Position Vikk as the layer before search, with a case summary attached, additive to what they run today.
 
-### 5. Feedback loop to the growth team
+### 5. Founding Attorney Program
+
+Be honest about volume up front, so firms don't quit in month two, and make "early" the reason to buy. Limited attorneys plus three banner slots per market means early firms get the whole share. Proposal: a named program for the first firms in each market with a 12-month rate lock, founding badge, slot priority, and a credit extension if the first 60 days are slow. I need two things to run it: a real weekly connect number by market, and his okay on the founding benefits. Full write-up in `founding-attorney-pitch.md`.
+
+### 6. Feedback loop to the growth team
 
 The posting asks for this. Make it a habit, not a hope:
 

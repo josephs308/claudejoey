@@ -5,6 +5,7 @@ Working folder for the Vikk Ads job (hired via Upwork, Dec 2026).
 - `README.md` – who/what/where: the brief on the company, the role, the deal, and the timeline.
 - `notes.md` – running notes and ideas. Add to the top as they come.
 - `day-1-with-nick.md` – agenda for the first day: asks, proposals, 30-day plan.
+- `founding-attorney-pitch.md` – honest expectation-setting on volume, turned into the reason to start now. Talk track plus the proposal for Nick.
 - `vikk-story.md` – the Vikk story in three lengths: one-liner, 90 seconds, long version. Sourced from the collateral.
 - `sales-framework.md` – the inbound call framework: chapter index plus working notes per chapter. Not a script.
 - `product-and-pricing.md` – cheat sheet built from Vikk's own sales collateral: the three products, plan tiers, the per-connect price matrix, positioning vs Google LSA, social proof, and the list of things the collateral doesn't answer.

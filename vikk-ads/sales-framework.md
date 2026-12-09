@@ -177,6 +177,8 @@ Bend by Chapter 2: junk calls → beat 5; cost swings → beat 6; missed calls �
 
 *Goal: a yes, a dated next step, or a clean no.*
 
+**Expectation setting goes here, before the recommendation.** One honest sentence on volume, then why early wins. Full talk track in `founding-attorney-pitch.md`. Never let a firm sign without hearing "it starts slow and builds, and here's why you're first."
+
 - Recommend one plan. Not three. Say why it fits what they told me in Chapters 2 and 3.
 - Sign-up path and what happens in the first week.
 - If not today: a specific next step with a date, not "I'll follow up."
