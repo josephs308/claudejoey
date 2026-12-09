@@ -118,6 +118,34 @@ California for the other big categories: Family $130, DUI $120, Business $110, I
 
 Rule of thumb across all practice areas: CA, NJ, DC and MA run about 1.4–1.5× default. TX and FL run about 1.07×. The South and Plains run about 0.85–0.9×.
 
+### Averages (50 states + DC)
+
+Overall average across every cell is $84, median $70. Useless on a call because of the spread. Use the practice-area average instead:
+
+| Practice area | Default | Average | Low | High |
+|---|---|---|---|---|
+| Medical malpractice | 230 | 247 | 195 | 340 |
+| Personal injury | 165 | 177 | 140 | 245 |
+| Family | 90 | 99 | 80 | 135 |
+| DUI / Traffic | 85 | 91 | 70 | 130 |
+| Business / Corporate | 80 | 85 | 70 | 115 |
+| IP | 80 | 85 | 70 | 115 |
+| Criminal defense | 70 | 78 | 60 | 105 |
+| Tax | 70 | 78 | 60 | 105 |
+| Consumer / Civil / Employee | 65 | 71 | 55 | 100 |
+| Entertainment / Media | 60 | 63 | 50 | 85 |
+| Real estate | 60 | 63 | 50 | 85 |
+| Immigration | 55 | 61 | 40 | 100 |
+| Environmental | 50 | 56 | 45 | 80 |
+| Bankruptcy | 50 | 54 | 40 | 70 |
+| Wills & Estates | 45 | 49 | 40 | 70 |
+| Administrative | 40 | 46 | 40 | 65 |
+| Pro bono | 25 | 25 | 25 | 30 |
+
+Most expensive states averaged across all practice areas: DC $115, NJ $110, CA $109, MA $108, MD $106. Cheapest: MS $67, WV $68, KY, MT, AR $69.
+
+On a call: quote their exact cell from prep. If they want a range first, "most states are between $140 and $245 for PI, average about $177."
+
 ### What the plan credits buy (if 1 credit = $1, unconfirmed)
 
 | Plan | Credits incl. bonus | CA PI connects at $230 | Effective $/connect | Default PI connects at $165 |
